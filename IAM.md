@@ -6,3 +6,7 @@ Who             is         accessing                what?
 ** Authenticity: Validating an Identity 
 ** Authorization: Validating an access (Permission)
 
+* Principal: Who makes call on aws services. https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html
+
+* types of users in AWS:
+** IAM User:
