@@ -25,3 +25,12 @@ Who             is         accessing                what?
 
 * CLI-Commands:
 ** S3: https://docs.aws.amazon.com/cli/latest/reference/s3/#available-commands
+
+* IAM Policy Simulator: Helps to dry run the applied policy on IAM user.
+** https://policysim.aws.amazon.com/home/index.jsp?#
+
+* IAM User Vs Role:
+ ** IAM User: long term user credential Access
+ ** IAM Role: Short Term Credential Access.
+
+* Identity Federation: use One identity catlogue to get sign in into another account; eg. many website gives Continue with Google, Facebook option to continue. 
