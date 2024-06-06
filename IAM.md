@@ -33,4 +33,4 @@ Who             is         accessing                what?
  ** IAM User: long term user credential Access
  ** IAM Role: Short Term Credential Access, Max 12 hrs session time, default 1hrs.
 
-* Identity Federation: use One identity catlogue to get sign in into another account; eg. many website gives Continue with Google, Facebook option to continue. 
+* Identity Federation: use One identity catlogue to get sign in into another account; eg. many website gives Continue with Google, Facebook option to continue.
