@@ -1,4 +1,4 @@
-IAM (Identity And Access Management: Manage access of AWS Resources.
+# IAM (Identity And Access Management: Manage access of AWS Resources.
 
 Who             is         accessing                what?
 (User Identity)            (Type of Permission)     (Aws Resource)
