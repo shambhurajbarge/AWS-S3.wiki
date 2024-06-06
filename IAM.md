@@ -10,13 +10,14 @@ Who             is         accessing                what?
 
 * Types of users in AWS:
   * IAM User:
-   * Previlage of accessing Aws Resources.
-   * Log in with Access Key and ID.
+   * Previlage of accessing Aws Resources based On allowed access by root user/IAM user.
+   * Log in with Access Key and ID/Password
  * ROOT User:
-   * Previlage of accessing Aws Resources.
-   * Log in with Access Key and ID.
+   * Previlage of accessing all Aws Resources.
+   * Log in with email id and password.
  * Fedrate User:
    * Previlage of accessing Aws Resources.
    * Log in with Access Key and ID.
 
+* Default Policy: No Access To created IAM User.
 
