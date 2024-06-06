@@ -21,3 +21,7 @@ Who             is         accessing                what?
 
 * Default Policy: No Access To created IAM User.
 
+* Access Key and ID: Programatically connect to Aws Resources.
+
+* CLI-Commands:
+** S3: https://docs.aws.amazon.com/cli/latest/reference/s3/#available-commands
