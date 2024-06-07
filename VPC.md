@@ -6,3 +6,11 @@
  * Region
  * Range of IP Addressess - Ip adddress uniquely Indentify Electric Device Over network.
  * CIDR - Classless Inter Domain routing - helps to defne range of IP.
+
+# CIDR
+ * IPv4 - 32 bit representation of IP address: 
+- traditional method: Devide IP adrress into 5 class: Cons- wastage of IP addressess
+
+![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/ccc39030-2dcb-405e-942a-9c16cdc55945)
+- Todays Method:
+![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/21ab8683-69ab-412f-a47b-77fbacb792ba)
