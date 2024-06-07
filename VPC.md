@@ -17,3 +17,11 @@
 
 - CIDR Ip Count Formula:
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/cc82468f-6184-4509-a8e9-403af1e5f145)
+
+# Subnet:
+- logically partition of VPC within AZ.
+- 1 AZ can have multiple subnet.
+- 1 subnet can not span across AZ.
+- Public Subnet -An internet Access.
+- Private Subnet - no internet Access.
+
