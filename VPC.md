@@ -14,3 +14,6 @@
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/ccc39030-2dcb-405e-942a-9c16cdc55945)
 - Todays Method:
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/21ab8683-69ab-412f-a47b-77fbacb792ba)
+
+- CIDR Ip Count Formula:
+![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/cc82468f-6184-4509-a8e9-403af1e5f145)
