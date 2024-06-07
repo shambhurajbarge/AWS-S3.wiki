@@ -5,3 +5,4 @@
 - Things needed to setup VPC:
  * Region
  * Range of IP Addressess - Ip adddress uniquely Indentify Electric Device Over network.
+ * CIDR - Classless Inter Domain routing - helps to defne range of IP.
