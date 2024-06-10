@@ -18,7 +18,13 @@
 - CIDR Ip Count Formula:
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/cc82468f-6184-4509-a8e9-403af1e5f145)
 
-1 Byte == 8 Bits == 0-255 positive number
+* 1 bits = 0 or 1 represent with 0 or 1.
+* 1 Byte == 8 Bits == 11111111 = 00000000 = 10010111  == 0-255 positive number
+* Ip address: 1 byte.1 byte.1 byte.1 byte == 32 bits == 4 bytes
+* Min IP: 0.0.0.0 Max: 255.255.255.255
+* Network: first three represent network
+* host: last one represent host
+
 # Subnet:
 - logically partition of VPC within AZ.
 - 1 AZ can have multiple subnet.
