@@ -35,9 +35,26 @@
 https://mxtoolbox.com/subnetcalculator.aspx
 - **Every Subnet has 5 IP reserved by default. remained used for deployed application** eg- 256 Ips in one subnet then 251 IPs can be used 5 are reserved.
 
+VPC - 10.0.0.0/16
+Subnet-1: 10.0.0.0/32
+Subnet-2: 10.0.0.1/32
+
 * Route Table:
  * VPC Come up with default main route table
- *
-*
+ * Destination: Final Place, where you want to Go.
+ * Target: Medium Through Which you want to travel
+ * eg: Suppose You want to go Mumbai to Delhi Via Flight: here Destination is Delhi and target is Flight.
+ * eg2: Want to connect IG to One Subnet: Select one IP Address as destionation like 0.0.0.0 as Destination IP and Internet GW is Medium.
+
+
+* Steps to create Public And Private Subnet and launch ec2 instance in public GW.
+1. Create VPC
+2. Create 2 subnets
+3. Create Internet Gateway.
+4. Attach IG to Created VPC.
+5. Create Route Table.
+6. Route Table: Edit and add IG.
+7. Change Route table Association in VPC with Subnet.
+
 
 
