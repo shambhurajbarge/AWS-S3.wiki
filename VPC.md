@@ -2,7 +2,7 @@
 - Logically isolated network in the cloud
 - Regional Service
 - Aws Every Region has Default VPC.
-- Things needed to setup VPC:
+* Things needed to setup VPC:
  * Region
  * Range of IP Addressess - Ip adddress is a number to Indentify electronic Device Over network.
  * CIDR - Classless Inter Domain routing - helps to defne range of IP.
@@ -31,4 +31,13 @@
 - 1 subnet can not span across AZ.
 - Public Subnet -An internet Access.
 - Private Subnet - no internet Access.
+- Ip assigned to one subnet should not overlap with another subnet called CIDR Overlapping issue. use tool to assign IP address.
+https://mxtoolbox.com/subnetcalculator.aspx
+- **Every Subnet has 5 IP reserved by default. remained used for deployed application** eg- 256 Ips in one subnet then 251 IPs can be used 5 are reserved.
+
+* Route Table:
+ * VPC Come up with default main route table
+ *
+*
+
 
