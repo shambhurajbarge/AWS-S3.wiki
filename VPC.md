@@ -22,8 +22,9 @@
 * 1 Byte == 8 Bits == 11111111 = 00000000 = 10010111  == 0-255 positive number
 * Ip address: 1 byte.1 byte.1 byte.1 byte == 32 bits == 4 bytes
 * Min IP: 0.0.0.0 Max: 255.255.255.255
-* Network: first three represent network
-* host: last one represent host
+* Network address: first three represent network
+* host address: last one represent host
+![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/90e62eea-9280-4e72-bdbb-04a31871df69)
 
 # Subnet:
 - logically partition of VPC within AZ.
@@ -33,8 +34,11 @@
 - Private Subnet - no internet Access.
 - Ip assigned to one subnet should not overlap with another subnet called CIDR Overlapping issue. use tool to assign IP address.
 https://mxtoolbox.com/subnetcalculator.aspx
-- **Every Subnet has 5 IP reserved by default. remained used for deployed application** eg- 256 Ips in one subnet then 251 IPs can be used 5 are reserved.
 
+# Reserved IP Address:
+- **Every Subnet has 5 IP reserved by default. remained used for deployed application** eg- 256 Ips in one subnet then 251 IPs can be used 5 are reserved.
+<img width="284" alt="image" src="https://github.com/shambhurajbarge/AWS-S3/assets/46330533/71d76947-95b3-43d2-848a-a5cf412b5270">
+-In each subnet CIDR block, the first 4 IP addresses and the last IP address are not available to users and cannot be assigned to instances. For example, in the subnet of the 10.0.0.0/24 CIDR block, the following 5 IP addresses are reserved.
 VPC - 10.0.0.0/16
 Subnet-1: 10.0.0.0/32
 Subnet-2: 10.0.0.1/32
@@ -55,6 +59,8 @@ Subnet-2: 10.0.0.1/32
 5. Create Route Table.
 6. Route Table: Edit and add IG.
 7. Change Route table Association in VPC with Subnet.
+
+* 
 
 
 
