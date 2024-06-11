@@ -75,6 +75,8 @@ Subnet-2: 10.0.0.1/32
 
 
 
+# Basic Architecture of VPC:
+![Uploading Screenshot 2024-06-11 214208.png…]()
 
 
 
