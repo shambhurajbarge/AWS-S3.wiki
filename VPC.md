@@ -22,8 +22,8 @@
 * 1 Byte == 8 Bits == 11111111 = 00000000 = 10010111  == 0-255 positive number
 * Ip address: 1 byte.1 byte.1 byte.1 byte == 32 bits == 4 bytes
 * Min IP: 0.0.0.0 Max: 255.255.255.255
-* Network address: first three represent network
-* host address: last one represent host
+* Network address: first three represent network, fixed
+* host address: last one represent host, variable
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/90e62eea-9280-4e72-bdbb-04a31871df69)
 
 # Subnet:
@@ -62,7 +62,19 @@ Subnet-2: 10.0.0.1/32
 6. Route Table: Edit and add IG.
 7. Change Route table Association in VPC with Subnet.
 
-* 
+
+* Internet GW:
+
+* Nat GW:
+-A Network Address Translation (NAT) gateway is a service that allows private subnet instances to connect to services outside of a virtual private cloud (VPC) while preventing external services from connecting to the instances
+- Deployed in Public Subnet.
+- Able to communicate with Internet GW.
+- Allow: out-bound Traffic , Restrict- in-bound traffic
+
+![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/ac52356a-5f2b-44ed-9b3f-e0f383ab8671)
+
+
+
 
 
 
