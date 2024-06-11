@@ -38,6 +38,8 @@ https://mxtoolbox.com/subnetcalculator.aspx
 # Reserved IP Address:
 - **Every Subnet has 5 IP reserved by default. remained used for deployed application** eg- 256 Ips in one subnet then 251 IPs can be used 5 are reserved.
 <img width="284" alt="image" src="https://github.com/shambhurajbarge/AWS-S3/assets/46330533/71d76947-95b3-43d2-848a-a5cf412b5270">
+
+
 -In each subnet CIDR block, the first 4 IP addresses and the last IP address are not available to users and cannot be assigned to instances. For example, in the subnet of the 10.0.0.0/24 CIDR block, the following 5 IP addresses are reserved.
 VPC - 10.0.0.0/16
 Subnet-1: 10.0.0.0/32
