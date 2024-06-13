@@ -72,7 +72,7 @@ Subnet-2: 10.0.0.1/32
 - Allow: out-bound Traffic , Restrict- in-bound traffic
 - NAT GW has Elastic IP Address, Static IP Address.- Supose one ec2 failed then same elastic Ip can be use for new Ec2, Improve User experience.
 - Nat GW attached to Public subnet.
-- Route table of private subnet update with Nat GW 0.0.0.0/32 
+- Route table of private subnet update with Nat GW 0.0.0.0/0 (anywhere)
 -
 
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/ac52356a-5f2b-44ed-9b3f-e0f383ab8671)
