@@ -70,13 +70,17 @@ Subnet-2: 10.0.0.1/32
 - Deployed in Public Subnet.
 - Able to communicate with Internet GW.
 - Allow: out-bound Traffic , Restrict- in-bound traffic
+- NAT GW has Elastic IP Address, Static IP Address.- Supose one ec2 failed then same elastic Ip can be use for new Ec2, Improve User experience.
+- Nat GW attached to Public subnet.
+- Route table of private subnet update with Nat GW 0.0.0.0/32 
+-
 
 ![image](https://github.com/shambhurajbarge/AWS-S3/assets/46330533/ac52356a-5f2b-44ed-9b3f-e0f383ab8671)
 
+* Connect private Ec2 instanace from public ec2:
+ * SSH Client/Cmd with pem keys.
 
 
-# Basic Architecture of VPC:
-![Uploading Screenshot 2024-06-11 214208.png…]()
 
 
 
