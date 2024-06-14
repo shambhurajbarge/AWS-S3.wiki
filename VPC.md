@@ -80,6 +80,10 @@ Subnet-2: 10.0.0.1/32
 * Connect private Ec2 instanace from public ec2:
  * SSH Client/Cmd with pem keys.
 
+* VPC EndPoint:
+ * Connect Private Subnet resources to other Aws resources (S3, Lambda) with out using internet (As Nat GW uses internet for connection).
+ * Most Secured way
+ * 
 
 
 
