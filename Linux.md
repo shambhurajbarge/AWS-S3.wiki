@@ -49,6 +49,7 @@ Think of it like texting instructions to your computer, and the shell is the one
 <img width="434" alt="image" src="https://github.com/user-attachments/assets/97b6774c-4529-446a-835e-20e8d1476df4">
  
 * Echo $SHELL  -- Get current Shell name
+***
 * Alias - give alias name to any complex cmd
 > Open the .bashrc file:
 
@@ -66,6 +67,48 @@ Think of it like texting instructions to your computer, and the shell is the one
 
 `source ~/.bashrc`
 
+***
+> touch 123.txt -- create file
+
+> touch 123.txt 234.txt 456.txt -- create more than 1 file 
+
+> vi 123.txt -- open file, to save and close type: esc + wq!
+
+> nano 123.txt -- open file, to save and close: ctrl+o then enter then ctrl+x
+
+>sudo cmd -- super user/ admin privileges
+
+> sudo su -- switch from current user to root user.
+
+> su john -- switch from current user to john user
+
+> cat /etc/passwd -- to see list of users
+***
+> grep -- used to search pattern in file or folder
+
+> grep "pattern" filename
+
+> example: grep "hello" file.txt
+
+> grep -n "main" script.sh   -- serch line number
+***
+> mkdir -- make directory
+
+> rmdir  -- remove directory
+
+>  rm  *.txt -- remove all file with suffix txt
+
+***
+*echo
+<img width="293" alt="image" src="https://github.com/user-attachments/assets/0ace6e90-859a-433c-b22d-b63ff82d662e">
+
+> a=123 -- assign variable
+
+> echo $a -- print variable
+
+> a=2  and b=3 -- assigned two number to variables
+
+> echo (($a+$b))  - Double parentheses are needed to perform any arithmetic operations
 ***
 
 
