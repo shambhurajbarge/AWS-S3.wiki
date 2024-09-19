@@ -99,7 +99,7 @@ Think of it like texting instructions to your computer, and the shell is the one
 >  rm  *.txt -- remove all file with suffix txt
 
 ***
-*echo
+### echo
 <img width="293" alt="image" src="https://github.com/user-attachments/assets/0ace6e90-859a-433c-b22d-b63ff82d662e">
 
 > a=123 -- assign variable
@@ -108,7 +108,7 @@ Think of it like texting instructions to your computer, and the shell is the one
 
 > a=2  and b=3 -- assigned two number to variables
 
-> echo (($a+$b))  - Double parentheses are needed to perform any arithmetic operations
+> echo $((a+b))  - Double parentheses are needed to perform any arithmetic operations
 ***
 
 
