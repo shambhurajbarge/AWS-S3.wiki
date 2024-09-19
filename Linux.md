@@ -44,3 +44,20 @@ Think of it like texting instructions to your computer, and the shell is the one
 
 > kernal Operations: Resource, memory, device management and system calls.
 
+### Linux CMD
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/b7b0c6db-301c-4bd7-9d69-c3edfeb09641">
+<img width="434" alt="image" src="https://github.com/user-attachments/assets/97b6774c-4529-446a-835e-20e8d1476df4">
+ 
+* Echo $SHELL  -- Get current Shell name
+
+
+
+
+
+
+
+
+
+
+
+
