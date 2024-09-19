@@ -34,7 +34,6 @@
 ***
 ### Shell
 > In simple terms, a shell in Linux is like a middleman between you and the computer. It's a program that lets you type commands to tell the computer what to do, like open files, run programs, or move things around. You type your command, and the shell translates it into actions that the computer can understand and execute.
-
 Think of it like texting instructions to your computer, and the shell is the one that reads your messages and makes things happen!
 
 > Popular Shell names: Bash, zsh, fish, tcsh
@@ -44,20 +43,29 @@ Think of it like texting instructions to your computer, and the shell is the one
 
 > kernal Operations: Resource, memory, device management and system calls.
 
+***
 ### Linux CMD
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/b7b0c6db-301c-4bd7-9d69-c3edfeb09641">
 <img width="434" alt="image" src="https://github.com/user-attachments/assets/97b6774c-4529-446a-835e-20e8d1476df4">
  
 * Echo $SHELL  -- Get current Shell name
+* Alias - give alias name to any complex cmd
+> Open the .bashrc file:
 
+`nano ~/.bashrc`
 
+> Add your alias to the file:
 
+`alias ll='ls -lah'`
 
+`ctrl+O`
+`enter`
+`ctrl+x`
 
+> Save and close the file, then run:
 
+`source ~/.bashrc`
 
-
-
-
+***
 
 
