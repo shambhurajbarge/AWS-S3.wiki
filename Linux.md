@@ -5,13 +5,42 @@
 
 > Why Linux -  Fast, secure, light-weight
 
-> Linux Vs Windows:
+***
+> ## Linux Vs Windows:
 
   * Windows comes with license (price), linux is free, open source
   * W-No many customization options present, L-Lots of linux options available in the market
   * W-Easy to get vulnerable, malware threats and L-Virus can't easily break the kernal.
 
+### Linux Distrubution
 > Linux: There are many different Linux distributions with various configurations, making it harder to write malware that can affect all Linux systems at once.
+
 > Windows: Since most systems use a standardized version of Windows, it’s easier for malware to be written in a way that affects a broad range of systems.
 
+### Security Focus in Design:
+> Linux: Many Linux distributions (especially server-oriented ones) have security built into their core philosophy. Tools like SELinux and AppArmor provide advanced security mechanisms.
+
+> Windows: Although Microsoft has significantly improved security in Windows over time, especially with tools like Windows Defender, the system was initially designed with a greater focus on ease of use rather than security.
+
+### Monolithic vs. Modular System:
+> Linux: Linux is highly modular, allowing administrators to build very specific system configurations with minimal services running, reducing the potential attack surface.
+
+> Windows: Windows systems tend to run more services by default, increasing the potential vectors for attack.
+
+***
+### Linux Architecture
+![image](https://github.com/user-attachments/assets/cf5c3719-59d5-40bc-a3d7-18bd5d9cd108)
+
+***
+### Shell
+> In simple terms, a shell in Linux is like a middleman between you and the computer. It's a program that lets you type commands to tell the computer what to do, like open files, run programs, or move things around. You type your command, and the shell translates it into actions that the computer can understand and execute.
+
+Think of it like texting instructions to your computer, and the shell is the one that reads your messages and makes things happen!
+
+> Popular Shell names: Bash, zsh, fish, tcsh
+***
+### Kernal
+> Is core computer program that make communication between software and hardware.
+
+> kernal Operations: Resource, memory, device management and system calls.
 
